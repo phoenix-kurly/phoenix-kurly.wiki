@@ -1,3 +1,3 @@
 🚧
 # Phoenix 협업 방법
-![image](https://user-images.githubusercontent.com/83347465/217480284-c77c66de-d4b3-44d9-8eb2-24ac80fa407b.png)
+![image](https://user-images.githubusercontent.com/83347465/217480461-95a49254-368f-4f3c-bb92-1e73654c0604.png)
