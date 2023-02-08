@@ -22,6 +22,7 @@
   <li><a href="https://github.com/phoenix-kurly/phoenix-kurly/wiki/%E2%9D%A4%EF%B8%8F%E2%80%8D%F0%9F%94%A5Phoenix-2%EC%A3%BC%EC%B0%A8">❤️‍🔥Phoenix 2주차</a></li>
  </ul>
 <h1> 🗓️ Daily Scrum </h1>
+ <ul>
  <details>
   <summary>
    🌈 2023.01
@@ -49,5 +50,4 @@
    <li><a href="https://github.com/phoenix-kurly/phoenix-kurly/wiki/2023.02.08-Daily-Scrum">02.08</a></li>
  </ul> 
 </details>
-   
-<h1><a href=""></a></h1> 
+</ul>
