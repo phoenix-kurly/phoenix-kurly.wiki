@@ -1,5 +1,9 @@
-멋쟁이 사자처럼 프론트엔드 스쿨4기 바닐라 프로젝트 랩13 Phoenix 입니다.
-Phoenix의 xiki페이지에 오신걸 환영합니다.
+![image](https://user-images.githubusercontent.com/83347465/217451088-83338d0e-7066-44d5-998a-3772cfc93717.png)
+<p align="center">LikeLion FE School 4기 Vanilla Project</p>
+
+## Welcome Phoenix pro.1-Karly Wiki
+
+멋쟁이 사자처럼 프론트엔드 스쿨4기 바닐라 프로젝트조 ❤️‍🔥Phoenix 입니다.
 
 ### Phoenix 프로젝트의 구성원
 
